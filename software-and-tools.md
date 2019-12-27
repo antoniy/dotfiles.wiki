@@ -133,15 +133,6 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
   - [InconsolataLGC Nerd Font Mono](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/InconsolataLGC): Inconsolata nerd font with Cyrillic support
 * [Source Code Pro](https://adobe-fonts.github.io/source-code-pro/): nice font for code editors and IDEs
 
-## Browser Extensions
-
-* [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/): bitwarden password manager plugin
-* [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/): very customizable blocker plugin with lots of features
-* [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/): prevents tracking by CDNs by caching locally
-* [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/): tries to open every site over HTTPS and if not possible prompts the user if he wants the non-secure version
-* [Vimium-FF](https://addons.mozilla.org/en-US/firefox/addon/vimium-ff/): vim key bindings for the browser
-* [Cookie Autodelete](https://addons.mozilla.org/en-US/firefox/addon/cookie-autodelete/): automatically delete cookies from all websites (there are also whitelist for sites to ignore)
-
 ## Security
 
 * [gnupg](https://gnupg.org/): open-source OpenPGP implementation
@@ -294,6 +285,15 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [Lombok](https://github.com/mplushnikov/lombok-intellij-plugin): Project Lombok plugin for IntelliJ
 * [Scala](https://github.com/JetBrains/intellij-scala): Scala language support
 * [Statistic](https://plugins.jetbrains.com/plugin/4509-statistic): shows project statistics
+## Browser Extensions
+
+* [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/): bitwarden password manager plugin
+* [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/): very customizable blocker plugin with lots of features
+* [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/): prevents tracking by CDNs by caching locally
+* [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/): tries to open every site over HTTPS and if not possible prompts the user if he wants the non-secure version
+* [Vimium-FF](https://addons.mozilla.org/en-US/firefox/addon/vimium-ff/): vim key bindings for the browser
+* [Cookie Autodelete](https://addons.mozilla.org/en-US/firefox/addon/cookie-autodelete/): automatically delete cookies from all websites (there are also whitelist for sites to ignore)
+
 ## Ham Radio
 
 * **rtl-sdr**: RTL SDR driver
