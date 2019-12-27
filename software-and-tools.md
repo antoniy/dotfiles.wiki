@@ -4,6 +4,9 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 
 ## Table of Contents
 
+
+<!-- vim-markdown-toc GFM -->
+
 * [Terminal](#terminal)
 * [Text Editor](#text-editor)
 * [Shell & Tools](#shell--tools)
@@ -15,7 +18,6 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [Presentation](#presentation)
 * [PDF Viewer](#pdf-viewer)
 * [Fonts](#fonts)
-* [Browser Extensions](#browser-extensions)
 * [Security](#security)
 * [Backup & Synchronization](#backup--synchronization)
 * [Monitoring](#monitoring)
@@ -30,9 +32,12 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [Virtualization & Conternarization](#virtualization--conternarization)
 * [Development](#development)
 * [IntelliJ IDEA Plugins](#intellij-idea-plugins)
+* [Browser Extensions](#browser-extensions)
 * [Ham Radio](#ham-radio)
 * [Subtitles](#subtitles)
 * [MacOSX Specific Tools](#macosx-specific-tools)
+
+<!-- vim-markdown-toc -->
 
 ## Terminal
 
