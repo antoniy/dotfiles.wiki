@@ -316,6 +316,6 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [iterm2](https://iterm2.com/): terminal emulator with dropdown support
 * [karabiner](https://pqrs.org/osx/karabiner/): keyboard remap tool for MacOSX ([dotfiles](https://github.com/antoniy/dotfiles/blob/master/.config/karabiner/karabiner.json))
 * [f.lux](https://justgetflux.com/): screen color temperature auto adjustment tool
-* * [Clocker](https://github.com/n0shake/Clocker): show multiple timezone clocks in the status bar
-* * [Scroll Reverser](https://pilotmoon.com/scrollreverser/): configure the scroll direction for mouse and trackpad to make it sane again
+* [Clocker](https://github.com/n0shake/Clocker): show multiple timezone clocks in the status bar
+* [Scroll Reverser](https://pilotmoon.com/scrollreverser/): configure the scroll direction for mouse and trackpad to make it sane again
 
