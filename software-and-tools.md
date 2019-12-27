@@ -120,8 +120,6 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 
 * [sent](https://tools.suckless.org/sent/): very simple and efficient tool for creating and rendering a presentation out of plain text files - part of the suckless tools
 
-" Plug 'nelstrom/vim-markdown-folding'
-" Plug 'nelstrom/vim-markdown-folding'
 ## PDF Viewer
 
 * [zathura](https://github.com/pwmt/zathura): document viewer - very lightweight, vim bindings
