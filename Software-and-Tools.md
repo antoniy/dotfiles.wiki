@@ -121,6 +121,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [unflac](https://github.com/ftrvxmtrx/unflac): split flac files
 * [Peek](https://github.com/phw/peek): simple screen recorder that allows making gif screencasts in seconds
 * [screenkey](https://gitlab.com/wavexx/screenkey): screencast tool to display keys pressed
+* [kdenlive](https://kdenlive.org/): open-source non-linear video editor
 
 ## Presentation
 
