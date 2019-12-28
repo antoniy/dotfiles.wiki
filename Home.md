@@ -1,5 +1,6 @@
 # Personal Wiki
 
+* [Dotfiles Usage Guide](Dotfiles-Usage-Guide)
 * [Sofware & Tools](Software-and-Tools)
 * [Vim Cheatsheet](Vim-Cheatsheet)
 * [Tmux Cheatsheet](Tmux-Cheatsheet)
