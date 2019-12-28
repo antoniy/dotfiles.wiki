@@ -10,6 +10,7 @@
 * [calibre-web](https://hub.docker.com/r/linuxserver/calibre-web): selfhosted calibre web version
 * [Airsonic](https://hub.docker.com/r/linuxserver/airsonic): selfhosted music streaming service
 * [Restructured Text (reSt)](https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html): another format similar to markdown for writing documents - more powerful
+* [Language Server Protocol](https://langserver.org/): ... and many vim plugins that supports it
 
 ## Articles
 
@@ -27,6 +28,7 @@
 ## Shell & tools
 
 * [Vim Casts](http://vimcasts.org): Vim screencast series
+* [Awesome Index](https://github.com/sindresorhus/awesome)
 * [awesome-zsh-plugins](https://github.com/zplug/zplug): repository for ZSH plugins
 * [Vim Awesome](https://vimawesome.com/): repository for Vim plugins
 * [Awesome Tmux](https://github.com/rothgar/awesome-tmux): repository with useful Tmux tricks, plugins, etc.

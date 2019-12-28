@@ -1,10 +1,10 @@
 # Personal Wiki
 
-* [Sofware & Tools](software-and-tools)
-* [Vim Wiki](vim-wiki)
-* [Tmux Wiki](tmux-wiki)
+* [Sofware & Tools](Software-and-Tools)
+* [Vim Cheatsheet](Vim-Cheatsheet)
+* [Tmux Cheatsheet](Tmux-Cheatsheet)
 
 ## Misc
 
 * [nohup, disown and &](nohup-disown-and-&)
-* [Useful Links](useful-links): A collection of useful websites, repositories and youtubers
+* [Useful Links](Useful-Links): A collection of useful websites, repositories and youtubers
