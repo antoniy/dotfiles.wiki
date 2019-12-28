@@ -4,7 +4,6 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 
 ## Table of Contents
 
-
 <!-- vim-markdown-toc GFM -->
 
 * [Terminal](#terminal)
@@ -71,6 +70,8 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [odt2txt](https://github.com/dstosberg/odt2txt): converter for ODT to text - used for previewing file content
 * [pdftotext](https://github.com/jalan/pdftotext): used for previewing PDFs as text
 * [mupdf-tools](https://www.mankier.com/1/mutool): used for previewing PDFs as text using `mutool` command
+* [jq](https://github.com/stedolan/jq/): command-line JSON processor
+* [yq](https://github.com/kislyuk/yq): command-line YAML/XML processor
 
 
 ## Window Managers
