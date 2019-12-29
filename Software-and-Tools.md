@@ -189,6 +189,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [xorg-setxkbmap](https://linux.die.net/man/1/setxkbmap): utility that comes with Xorg which allow us to set keyboard layouts and modifier keys behavior. I also use it to map **Caps Lock** key to act as **Ctrl** key when pressed in combination with another key.
 * [sxhkd](https://github.com/baskerville/sxhkd): Simple X hotkey daemon
 * [sbxkb](https://www.freebsdsoftware.org/x11/sbxkb.html): keyboard layout indicator and switcher for status bars
+* [xkb-switch](https://github.com/ierton/xkb-switch): switch X keyboard layouts from command line (dependency of vim-xkbswitch)
 
 ## VPN
 
