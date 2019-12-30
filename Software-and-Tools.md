@@ -19,6 +19,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [Backup & Synchronization](#backup--synchronization)
 * [Monitoring](#monitoring)
 * [Archivers](#archivers)
+* [Social](#social)
 * [Download Utilities](#download-utilities)
 * [Keyboard](#keyboard)
 * [VPN](#vpn)
@@ -54,7 +55,6 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [tmux](https://github.com/tmux/tmux): tmux is part of my "essential package" and it does not need any introduction ([dotfiles](https://github.com/antoniy/dotfiles/blob/master/.tmux.conf))
 * [exa](https://the.exa.website/): modern ls replacement with nice visuals and easy to use features
 * [fzf](https://github.com/junegunn/fzf): fuzzy finder written in go: opinioated find alternative - faster, colors, easier features
-* [forgit](https://github.com/wfxr/forgit): a set of interactive fzf-based Git utilities
 * [the_silver_searcher](https://github.com/ggreer/the_silver_searcher): code searcher tool. I use it as a dependency of `fzf.vim` Vim plugin.
 * [fd](https://github.com/sharkdp/fd): opinioated find alternative - faster, colors, a lot of features (close to find)
 * [highlight](http://www.andre-simon.de/doku/highlight/highlight.php): source code to formatted text converted - very useful for highlighting code and config files in the shell
@@ -170,13 +170,17 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [atool](http://www.nongnu.org/atool/): Script for managing various file archives - used for preview
 * [xarchiver](https://sourceforge.net/projects/xarchiver/): frontend for multiple archive tools - 7z, zip, rar, tar, bzip2, gzip, etc.
 
+## Social
+
+* [youtube-viewer](https://github.com/trizen/youtube-viewer): lightweight CLI app for searching and streaming youtube videos from command line
+* [rtv](https://github.com/michael-lazar/rtv): command-line Reddit browser
+
 ## Download Utilities
 
 * [wget](https://www.gnu.org/software/wget/): download utility
 * [curl](https://curl.haxx.se/): command-line tool to transfer data to/from endpoints - HTTP, FTP, IMAP, LDAP, POP3, and many more
 * [httpie](https://httpie.org/): command-line HTTP client with nice interface, colors and lots of features
 * [youtube-dl](http://ytdl-org.github.io/youtube-dl/): command-line tool for downloading audio and video streams from hundreds of different sources (not just YouTube)
-* [youtube-viewer](https://github.com/trizen/youtube-viewer): lightweight CLI app for searching and streaming youtube videos from command line
 * [qbittorrent](https://www.qbittorrent.org/): robust and fast torrent client with GUI
 * [rtorrent](https://github.com/rakshasa/rtorrent): command-line fast torrent client with lots of features
 * [transmission](https://github.com/transmission/transmission): used only `transmission-show` utility for previewing `.torrent` files
