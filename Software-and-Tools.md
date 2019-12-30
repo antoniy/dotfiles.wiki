@@ -2,8 +2,6 @@
 
 Here is a list of most of the software and tools I use on a day to day basis. There are also specialized items listed or duplicates of stuff I used before I replaced them with other tools but they are still my backups. I've omitted most basic system installation tools for X, networking, video drivers, linux base, etc.
 
-## Table of Contents
-
 <!-- vim-markdown-toc GFM -->
 
 * [Terminal](#terminal)
@@ -268,6 +266,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 ## Development
 
 * [git](https://git-scm.com/): distributed VCS
+* [hub](https://github.com/github/hub): command-line wrapper for git to work with GitHub
 * [gradle](https://gradle.org/): java build and dependency management tool
 * [maven](https://maven.apache.org/): java build and dependency management tool
 * [sbt](https://github.com/sbt/sbt): scala build tool
