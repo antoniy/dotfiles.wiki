@@ -55,4 +55,5 @@
 * https://github.com/sdaschner/dotfiles
 * https://gitlab.com/davidv171/dotfiles
 * https://github.com/BrodieRobertson/dotfiles/
+* https://github.com/wfxr/dotfiles/
 

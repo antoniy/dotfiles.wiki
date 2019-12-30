@@ -230,6 +230,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [iputils:](http://www.skbuff.net/iputils/) network monitoring tools - including ping
 * [iproute2](https://git.kernel.org/pub/scm/network/iproute2/iproute2.git): IP routing utilities
 * [openssh](https://www.openssh.com/): SSH client and server
+* [mosh](https://github.com/mobile-shell/mosh/): UDP based alternative to SSH with roaming support (use SSH authentication) and does not requre root access to run
 * [socat](http://www.dest-unreach.org/socat/): multipurpose relay tool
 * [wireshark](https://www.wireshark.org/): GUI-based network protocol analyzer and traffic sniffer
 
