@@ -50,7 +50,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 
 ## Shell & Tools
 
-* zsh: powerful shell with lots of features ([dotfiles](https://github.com/antoniy/dotfiles/blob/master/.config/zsh/.zshrc))
+* [zsh](http://zsh.sourceforge.net/): powerful shell with lots of features ([dotfiles](https://github.com/antoniy/dotfiles/blob/master/.config/zsh/.zshrc))
 * [zplug](https://github.com/zplug/zplug): plugin manager for ZSH
 * [tmux](https://github.com/tmux/tmux): tmux is part of my "essential package" and it does not need any introduction ([dotfiles](https://github.com/antoniy/dotfiles/blob/master/.tmux.conf))
 * [exa](https://the.exa.website/): modern ls replacement with nice visuals and easy to use features
