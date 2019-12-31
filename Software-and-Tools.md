@@ -70,7 +70,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [mupdf-tools](https://www.mankier.com/1/mutool): used for previewing PDFs as text using `mutool` command
 * [jq](https://github.com/stedolan/jq/): command-line JSON processor
 * [yq](https://github.com/kislyuk/yq): command-line YAML/XML processor
-
+* [terminal_markdown_viewer](https://github.com/axiros/terminal_markdown_viewer): styled terminal markdown viewer
 
 ## Window Managers
 
