@@ -72,6 +72,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [yq](https://github.com/kislyuk/yq): command-line YAML/XML processor
 * [terminal_markdown_viewer](https://github.com/axiros/terminal_markdown_viewer): styled terminal markdown viewer
 * [pet](https://github.com/knqyf263/pet): Simple command-line snippet manager, written in Go.
+* [up](https://github.com/akavel/up): Ultimate Plumber is a tool for writing Linux pipes with instant live preview
 
 ## Window Managers
 
