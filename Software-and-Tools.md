@@ -73,6 +73,9 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [terminal_markdown_viewer](https://github.com/axiros/terminal_markdown_viewer): styled terminal markdown viewer
 * [pet](https://github.com/knqyf263/pet): Simple command-line snippet manager, written in Go.
 * [up](https://github.com/akavel/up): Ultimate Plumber is a tool for writing Linux pipes with instant live preview
+* [buku](https://github.com/jarun/buku): browser independent CLI bookmarks manager
+* [thefuck](https://github.com/nvbn/thefuck): Correct you previous command based on lots of rules
+* [wttr.in](https://github.com/chubin/wttr.in): Online weather http endpoint that outputs all kinds of weather format for terminal use
 
 ## Window Managers
 
@@ -122,6 +125,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [Peek](https://github.com/phw/peek): simple screen recorder that allows making gif screencasts in seconds
 * [screenkey](https://gitlab.com/wavexx/screenkey): screencast tool to display keys pressed
 * [kdenlive](https://kdenlive.org/): open-source non-linear video editor
+* [asciinema](https://asciinema.org/): record and share terminal sessions in a text-based form - no video involved
 
 ## Presentation
 

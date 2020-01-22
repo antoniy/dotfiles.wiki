@@ -37,6 +37,7 @@
 * [Fzf Wiki - Examples](https://github.com/junegunn/fzf/wiki/Examples): a lot of interesting examples for uses of fzf
 * [Vim Cheatsheet](http://vimsheet.com/): great Vim cheatsheet
 * [Vim Cheat Sheet](https://devhints.io/vim): another nice Vim cheatsheet
+* [Project Awesome](https://project-awesome.org/): Awesome lists in one place
 
 ## YouTube Channels
 
