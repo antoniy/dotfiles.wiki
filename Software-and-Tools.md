@@ -76,6 +76,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [buku](https://github.com/jarun/buku): browser independent CLI bookmarks manager
 * [thefuck](https://github.com/nvbn/thefuck): Correct you previous command based on lots of rules
 * [wttr.in](https://github.com/chubin/wttr.in): Online weather http endpoint that outputs all kinds of weather format for terminal use
+* [stow](https://www.gnu.org/software/stow/): symlink manager used in for dotfiles management
 
 ## Window Managers
 
