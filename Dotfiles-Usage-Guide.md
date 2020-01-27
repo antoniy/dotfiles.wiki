@@ -1,63 +1,56 @@
 # Dotfiles Setup Guide
 
-Config files are placed in bare Git repository. This eliminates the need of tooling, symlinks or other special configuration. Config file structure is preserved exactly as it is originally on the system.
+Dotfiles are structured to use [GNU Stow](https://www.gnu.org/software/stow/) and [Git](https://git-scm.com/). Stow is a tool that manages symlinks with care to not do any destructive actions and dry-run support.
 
-## New repository from scratch
+## Installation
 
-For initial initialization, we need to create the repository and configure a few minor things:
+You need to install `git` and `stow` to be able to use the dotfiles management mechanism.
 
-Create new bare Git repository
+**Arch**
+
 ```sh
-git init --bare $HOME/.cfg
+pacman -S git stow
 ```
 
-Add an alias Git command to access our new repository and configure it to use home directory as a working tree. The command below pipes the output to `.zshrc` but feel free to adjust for your prefered shell.
+**MacOSX**
+
 ```sh
-echo "alias config='/usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME'" >> $HOME/.zshrc
+brew install git stow
 ```
 
-Configure our new repo to now show *untracked* files in status. This is useful as our entire home directory is our working tree and we probably don't want to see every single file we have as an untracked one.
+Clone dotfiles repository somewhere convenient. For this example, we'll use `~/.dotfiles` directory:
+
 ```sh
-config config --local status.showUntrackedFiles no
+git clone https://github.com/antoniy/dotfiles.git ~/.dotfiles
 ```
 
-Afterwards adding configuration to the repository is trivial.
-```sh
-config status
-config add .vimrc
-config commit -m "Add vimrc"
-config add .bashrc
-config commit -m "Add bashrc"
-config push
-```
-## Install on a new system
+### Automatic installation
 
-We'll need to create our alias again:
+We can deploy our dotfiles automatically using `make`:
+
 ```sh
-alias config='/usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME'
+cd ~/.dotfiles
+make        # deploy default minimal configurations
+make darwin # deploy all MacOSX configs
+make linux  # deploy all Linux configs
 ```
 
-We'll also add `.gitignore` file that will indicate that we should ignore the repo itself.
+Check out `Makefile` for details of what each one of the above does.
+
+### Manual 
+
+For more control, we can use `stow` directly to deploy our configs.
+
 ```sh
-echo ".cfg" >> .gitignore
+stow --no-fold -nvRt ~ git
 ```
 
-Then we should clone the repo itself.
+Here `-n` flag indicates that this is gonna be a dry-run. Togather with `-v` (verbose) flag we will get all the information of what would happen without doing any changes to our system. The `-R` will restow (unlink and then link) the specified modules. `-t <dir>` indicates the target directory for stow to link our files - in this case our home directory. Final parameter is our modules (divided by space). `--no-fold` is useful for some modules to tell stow not to link directory containing the config files but to link each config file individually. This is useful because sometimes we link a specific config file but the software has other files in the same directory that we don't want to bring to our dotfiles repository (as it will be the case if the whole config directory is a link to our dotfiles).
+
+To install specified modules we can do:
+
 ```sh
-git clone --bare <repo-url> $HOME/.cfg
+stow --no-fold -vRt ~ git zsh tmux bat
 ```
 
-We need to configure the repo to not show untracked files.
-```sh
-config config --local status.showUntrackedFiles no
-```
-
-And then it's a matter of working with standard Git though we'll do it through our `config` alias.
-```sh
-config checkout
-config status
-config add .vimrc
-config commit -m "Add vimrc"
-```
-
-Inspiration: https://www.atlassian.com/git/tutorials/dotfiles
+For more information about using stow check out `man stow`.
