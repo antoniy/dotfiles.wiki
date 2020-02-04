@@ -1,4 +1,4 @@
-# Shell CHeetsheet
+# Shell Cheatsheet
 
 ## Basic
 
