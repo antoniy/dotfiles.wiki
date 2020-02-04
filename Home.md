@@ -4,6 +4,7 @@
 * [Sofware & Tools](Software-and-Tools)
 * [Vim Cheatsheet](Vim-Cheatsheet)
 * [Tmux Cheatsheet](Tmux-Cheatsheet)
+* [Shell Cheatsheet](Shell-Cheatsheet)
 
 ## Misc
 
