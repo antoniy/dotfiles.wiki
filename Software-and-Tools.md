@@ -70,6 +70,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [mupdf-tools](https://www.mankier.com/1/mutool): used for previewing PDFs as text using `mutool` command
 * [jq](https://github.com/stedolan/jq/): command-line JSON processor
 * [yq](https://github.com/kislyuk/yq): command-line YAML/XML processor
+* [fx](https://github.com/antonmedv/fx): command-line JSON viewer
 * [terminal_markdown_viewer](https://github.com/axiros/terminal_markdown_viewer): styled terminal markdown viewer
 * [pet](https://github.com/knqyf263/pet): Simple command-line snippet manager, written in Go.
 * [up](https://github.com/akavel/up): Ultimate Plumber is a tool for writing Linux pipes with instant live preview
