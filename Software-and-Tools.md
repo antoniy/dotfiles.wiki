@@ -78,6 +78,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [thefuck](https://github.com/nvbn/thefuck): Correct you previous command based on lots of rules
 * [wttr.in](https://github.com/chubin/wttr.in): Online weather http endpoint that outputs all kinds of weather format for terminal use
 * [stow](https://www.gnu.org/software/stow/): symlink manager used in for dotfiles management
+* [vidir](https://github.com/trapd00r/vidir): useful script for bulk rename/delete filenames - already incorporated into `.local/bin/vidir`
 
 ## Window Managers
 
@@ -103,6 +104,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 
 ## File Managers
 
+* [nnn](https://github.com/jarun/nnn): super fast and small file manager with bulk rename support + many other features
 * [lf](https://github.com/gokcehan/lf): ranger-like file manager written in go an works way faster than ranger. Use it as my main terminal file manager. ([dotfiles](https://github.com/antoniy/dotfiles/blob/master/.config/lf/lfrc))
 * [ranger](https://github.com/ranger/ranger): terminal file manager written in python with lots of features. It's my backup file manager.
 * [pcmanfm](https://wiki.lxde.org/en/PCManFM): LXDE file manager for GUI work
@@ -128,6 +130,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [screenkey](https://gitlab.com/wavexx/screenkey): screencast tool to display keys pressed
 * [kdenlive](https://kdenlive.org/): open-source non-linear video editor
 * [asciinema](https://asciinema.org/): record and share terminal sessions in a text-based form - no video involved
+* [beets](https://github.com/beetbox/beets/): awesome music library manager and tagger
 
 ## Presentation
 
