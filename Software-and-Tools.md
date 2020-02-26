@@ -248,6 +248,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [mosh](https://github.com/mobile-shell/mosh/): UDP based alternative to SSH with roaming support (use SSH authentication) and does not requre root access to run
 * [socat](http://www.dest-unreach.org/socat/): multipurpose relay tool
 * [wireshark](https://www.wireshark.org/): GUI-based network protocol analyzer and traffic sniffer
+* [speedtest-cli](https://github.com/sivel/speedtest-cli): CLI interface for speedtest.net
 
 ## System
 
