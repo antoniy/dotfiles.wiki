@@ -7,7 +7,7 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [Terminal](#terminal)
 * [Text Editor](#text-editor)
 * [Shell & Tools](#shell--tools)
-* [Window Managers](#window-managers)
+* [X and WMs](#x-and-wms)
 * [Notification Daemon](#notification-daemon)
 * [Browsers](#browsers)
 * [File Managers](#file-managers)
@@ -80,12 +80,39 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [stow](https://www.gnu.org/software/stow/): symlink manager used in for dotfiles management
 * [vidir](https://github.com/trapd00r/vidir): useful script for bulk rename/delete filenames - already incorporated into `.local/bin/vidir`
 
-## Window Managers
+## X and WMs
 
-* [i3-gaps](https://github.com/Airblader/i3): a clone of [i3](https://i3wm.org/) WM with more features ... and gaps ([dotfiles](https://github.com/antoniy/dotfiles/blob/master/.config/i3/config))
-* [i3lock](https://i3wm.org/i3lock/): simple and lightweight screen locker
-* [i3status](https://i3wm.org/i3status/): generate status bar for i3blocks, dzen2, xmobar and others
-* [polybar](https://polybar.github.io/): build nice status bars ([dotfiles](https://github.com/antoniy/dotfiles/blob/master/.config/polybar/config))
+* Xorg utilities
+  * [xdg-utils](https://www.freedesktop.org/wiki/Software/xdg-utils/): tools to interact with desktop environment:
+    * **xdg-desktop-menu** - *Install desktop menu items*
+    * **xdg-desktop-icon** - *Install icons on the user's desktop*
+    * **xdg-email** - *Compose a new email in the user's preferred email client, potentially with subject and other info filled in*
+    * **xdg-icon-resource** - *Install icon resources*
+    * **xdg-mime** - *Query and install MIME types and associations*
+    * **xdg-open** - *Open a URL in the user's preferred application that handles the respective URL or file type*
+    * **xdg-screensaver** - *Enable, disable, or suspend the screensaver*
+    * **xdg-settings** - *Get or set the default web browser and URL handlers*
+  * [xclip](https://github.com/astrand/xclip): command-line utility to work with X11 server clipboard
+  * [xsel](http://www.vergenet.net/~conrad/software/xsel/): command-line interface to X11 clipboard
+  * [xdo](https://github.com/baskerville/xdo): small X utility to perform actions on windows
+  * [xdotool](https://github.com/jordansissel/xdotool): command-line X11 automation tool
+  * [xwininfo](https://linux.die.net/man/1/xwininfo): X window information
+  * [xprop](https://linux.die.net/man/1/xprop): X window properties inspector
+  * [xautolock](https://linux.die.net/man/1/xautolock): automatic lock/screensaver trigger
+  * [xset](https://linux.die.net/man/1/xset): preference utility for X
+  * [xev](https://linux.die.net/man/1/xev): print contents of X events. example: `xev -event keyboard`
+  * [xsetroot](https://linux.die.net/man/1/xsetroot): X root window parameter set utility - used for setting mouse pointer style.
+  * [i3lock](https://i3wm.org/i3lock/): simple and lightweight screen locker
+  * [picom](https://github.com/yshui/picom): compositor for WM
+
+* Window Manager
+  * [xmonad](http://xmonad.org/): feature rich and awesome window manager ([dotfiles](https://github.com/antoniy/dotfiles/blob/master/xmonad/.xmonad/xmonad.hs))
+  * [xmobar](https://xmobar.org/): nice customizable companion panel for xmonad ([dotfiles](https://github.com/antoniy/dotfiles/blob/master/xmobar/.config/xmobar/))
+
+* Old configs
+  * [i3-gaps](https://github.com/Airblader/i3): a clone of [i3](https://i3wm.org/) WM with more features ... and gaps ([dotfiles](https://github.com/antoniy/dotfiles/blob/master/.config/i3/config))
+  * [i3status](https://i3wm.org/i3status/): generate status bar for i3blocks, dzen2, xmobar and others
+  * [polybar](https://polybar.github.io/): build nice status bars ([dotfiles](https://github.com/antoniy/dotfiles/blob/master/.config/polybar/config))
 
 ## Notification Daemon
 
@@ -260,19 +287,6 @@ Here is a list of most of the software and tools I use on a day to day basis. Th
 * [gparted](https://gparted.org/): partition manager
 * [ncdu](https://dev.yorhel.nl/ncdu): disk usage analyzer for the terminal with ncurses interface
 * [ntfs-3g](https://www.tuxera.com/community/open-source-ntfs-3g/): open source ntfs driver
-* [xdg-utils](https://www.freedesktop.org/wiki/Software/xdg-utils/): tools to interact with desktop environment:
-  * **xdg-desktop-menu** - *Install desktop menu items*
-  * **xdg-desktop-icon** - *Install icons on the user's desktop*
-  * **xdg-email** - *Compose a new email in the user's preferred email client, potentially with subject and other info filled in*
-  * **xdg-icon-resource** - *Install icon resources*
-  * **xdg-mime** - *Query and install MIME types and associations*
-  * **xdg-open** - *Open a URL in the user's preferred application that handles the respective URL or file type*
-  * **xdg-screensaver** - *Enable, disable, or suspend the screensaver*
-  * **xdg-settings** - *Get or set the default web browser and URL handlers*
-* [xclip](https://github.com/astrand/xclip): command-line utility to work with X11 server clipboard
-* [xsel](http://www.vergenet.net/~conrad/software/xsel/): command-line interface to X11 clipboard
-* [xdo](https://github.com/baskerville/xdo): small X utility to perform actions on windows
-* [xdotool](https://github.com/jordansissel/xdotool): command-line X11 automation tool
 
 ## Virtualization & Conternarization
 
